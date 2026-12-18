@@ -43,6 +43,7 @@ The plugin connects to `appealbase.com`. Search queries, filter parameters, and 
 ```
 appealbase-plugin/
 ├── .claude-plugin/
+│   ├── icon.png          # Plugin icon (512×512 PNG)
 │   └── plugin.json       # Plugin manifest
 ├── .mcp.json             # MCP server configuration
 ├── skills/

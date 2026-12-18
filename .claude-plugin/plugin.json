@@ -6,5 +6,7 @@
   "author": {
     "name": "Appealbase",
     "url": "https://www.appealbase.com"
-  }
+  },
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.appealbase.com/privacy"
 }
